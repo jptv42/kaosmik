@@ -70,6 +70,7 @@ $routes->group('admin', ['namespace' => 'App\Controllers\Admin', 'filter' => 'gr
         $routes->post('update', 'LevelThresholdController::update');
         $routes->post('create', 'LevelThresholdController::create');
         $routes->post('delete', 'LevelThresholdController::delete');
+
     });
 
     $routes->group('rarity-level', function ($routes) {
