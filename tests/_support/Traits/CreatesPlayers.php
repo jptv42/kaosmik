@@ -3,9 +3,11 @@
 namespace Tests\Support\Traits;
 
 use App\Entities\Hero;
+use App\Entities\Mission;
 use App\Entities\Player;
 use App\Entities\User;
 use App\Models\HeroModel;
+use App\Models\MissionModel;
 use App\Models\PlayerModel;
 use App\Models\UserModel;
 
